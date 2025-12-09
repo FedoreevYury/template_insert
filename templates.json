@@ -1,0 +1,16 @@
+[
+  {
+    "name": "main cpp",
+    "content": "int main() {\n    \n    return 0;\n}",
+    "shortcut": "main cpp"
+  },
+  {
+    "name": "for loop cpp",
+    "content": "for (int i = 0; i < n; i++) {\n    \n}",
+    "shortcut": "for cpp"
+  },
+  { "name": "Quicksort cpp",
+    "content": "void quicksort(vector<int>& arr, int left, int right) {\n    if (left >= right) return;\n    int pivot = arr[left + (rand() % (right - left + 1))];\n    int i = left, j = right;\n    while (i <= j) {\n        while (arr[i] < pivot) i++;\n        while (arr[j] > pivot) j--;\n        if (i <= j) {\n            swap(arr[i], arr[j]);\n            i++; j--;\n        }\n    }\n    quicksort(arr, left, j);\n    quicksort(arr, i, right);\n}",
+    "shortcut": "Qicksort cpp"
+  }
+]
